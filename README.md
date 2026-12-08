@@ -10,7 +10,7 @@
 
 A file-by-file record of your Hermes runs, with quick diffs and individual edit history. Changes stay available after a restart, including edits that were later undone.
 
-<sub>POWERED BY <a href="https://github.com/NousResearch/hermes-agent">HERMES AGENT</a> &nbsp;·&nbsp; COMMUNITY PLUGIN &nbsp;·&nbsp; VERSION 0.1.0</sub>
+<sub>POWERED BY <a href="https://github.com/NousResearch/hermes-agent">HERMES AGENT</a> &nbsp;·&nbsp; COMMUNITY PLUGIN &nbsp;·&nbsp; VERSION 0.1.1</sub>
 
 <br /><br />
 
@@ -18,7 +18,7 @@ A file-by-file record of your Hermes runs, with quick diffs and individual edit 
 
 </div>
 
-![Session changes showing a restored file and its intermediate edit in Hermes Desktop](assets/session-changes.png)
+![Chat changes in the redesigned Hermes Desktop: a restored file and one of its recorded edits](assets/session-changes.png)
 
 ## Powered by Hermes
 
@@ -31,7 +31,7 @@ Session Diff uses the existing Hermes Agent hooks, tool middleware, and Desktop 
 | **Find the files**<br />Follow the focused chat, select a recorded session, or filter the file list. Added, modified, deleted, and restored files have distinct labels. | **Read the diff**<br />See line numbers, additions, and deletions. Copy the displayed patch when you need it elsewhere. |
 | **Trace an edit**<br />Open individual captured operations. A file changed and restored still has a history, even when its net diff is empty. | **Choose the scope**<br />Compare the latest run, an earlier run, or the whole session. The journal survives commits and app restarts. |
 
-The viewer is read-only. It does not stage, commit, revert, or edit your files.
+The viewer is read-only. It does not stage, commit, revert, or edit your files. It follows your Desktop theme in both the redesigned and the classic interface, light or dark, and stacks its file list above the diff in a narrow pane.
 
 Hermes already includes inline tool diffs, a changed-files card, and Git Review. This plugin adds a persistent journal across runs, intermediate versions, and bounded capture around terminal commands.
 
@@ -44,11 +44,11 @@ hermes plugins install Adolanium/hermes-session-diff
 hermes plugins enable hermes-session-diff
 ```
 
-Restart the gateway. In Desktop, rescan or reload plugins, then enable **Session changes** under **Capabilities → Plugins**. Open the right pane, or choose **Open session changes** in the command palette.
+Restart the gateway. In Desktop, turn on **Session changes** in **Hermes Market → Plugins** (**Capabilities → Plugins** in the classic interface). Open the right sidebar, or choose **Open chat changes** in the command palette. The redesigned Desktop calls the pane **Chat changes** and sessions chats; the classic interface keeps **Session changes**.
 
 Both components matter: the Agent component records changes, and the Desktop component displays them. Recording begins with new tool calls after the recorder is enabled.
 
-Prefer a download? Extract the [release ZIP](https://github.com/Adolanium/hermes-session-diff/releases/download/v0.1.0/hermes-session-diff-0.1.0.zip) into your profile's `$HERMES_HOME/plugins/` directory, then enable the plugin and restart as above. See the [reference](docs/reference.md#installation-details) for profile paths and remote gateways.
+Prefer a download? Extract the [release ZIP](https://github.com/Adolanium/hermes-session-diff/releases/download/v0.1.1/hermes-session-diff-0.1.1.zip) into your profile's `$HERMES_HOME/plugins/` directory, then enable the plugin and restart as above. See the [reference](docs/reference.md#installation-details) for profile paths and remote gateways.
 
 ## Try it
 
