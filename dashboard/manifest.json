@@ -1,7 +1,7 @@
 {
   "name": "hermes-session-diff",
   "label": "Session changes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Recorded file changes for the desktop viewer.",
   "tab": { "hidden": true },
   "entry": "index.js",
