@@ -67,7 +67,7 @@ Run the following with the Python environment from a normal Hermes installation.
 ```sh
 python tests/integration.py
 python scripts/package.py
-python tests/integration.py --archive dist/hermes-session-diff-0.1.2.zip
+python tests/integration.py --archive dist/hermes-session-diff-0.1.3.zip
 ```
 
 The integration check installs into a temporary Hermes home, runs the native validator, loads the real plugin manager, executes file tools, and reads the resulting HTTP diff. It does not modify the active installation.
