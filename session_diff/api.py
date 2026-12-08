@@ -8,7 +8,7 @@ router = APIRouter()
 
 @router.get("/sessions")
 def sessions():
-    return {"sessions": Store().sessions(), "version": "0.1.2"}
+    return {"sessions": Store().sessions(), "version": "0.1.3"}
 
 
 @router.get("/changes")
