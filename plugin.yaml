@@ -1,5 +1,5 @@
 name: hermes-session-diff
-version: 0.1.1
+version: 0.1.2
 description: Persistent session file changes and quick diffs in Hermes Desktop.
 author: Adolanium
 license: MIT
